@@ -11,13 +11,12 @@
         "qwen/qwen3.6-35b-a3b": {
           "name": "Qwen 3.6 35b A3B q6 MLX (local)"
         },
-        "unsloth/qwen3.6-35b-a3b-mlx": {
-          "name": "Qwen 3.6 35b A3B q8 MLX (local)"
+        "qwen3.6-27b-mlx": {
+          "name": "Qwen 3.6 27b q6 MLX (local)"
         }
       }
     }
   },
-  "lsp": true,
   "compaction": {
     "auto": false,
     "prune": true,
