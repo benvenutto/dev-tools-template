@@ -9,17 +9,22 @@
       },
       "models": {
         "qwen/qwen3.6-35b-a3b": {
-          "name": "Qwen 3.6 35b A3B q6 MLX (local)"
+          "name": "Qwen 3.6 35b A3B MoE q6 MLX (local)",
+          "context": 98304,
+          "max_output_tokens": 8192,
+          "compaction_threshold_pct": 0.75
         },
         "qwen3.6-27b-mlx": {
-          "name": "Qwen 3.6 27b q6 MLX (local)"
+          "name": "Qwen 3.6 27b Dense q6 MLX (local)"
         }
       }
     }
   },
   "compaction": {
-    "auto": false,
-    "prune": true,
-    "reserved": 10000
+    "auto": true,
+    "prune": false,
+    "reserved": 10000,
+    "threshold": 0.75,
+    "preserveSystemPrompt": true
   }
 }
